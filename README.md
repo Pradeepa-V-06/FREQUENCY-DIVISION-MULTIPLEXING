@@ -110,11 +110,11 @@ subplot(3,2,4); plot(t,dm4); title("Recovered Signal 4");
 subplot(3,2,5); plot(t,dm5); title("Recovered Signal 5");
 subplot(3,2,6); plot(t,dm6); title("Recovered Signal 6");
 ```
+
 ### OUTPUT
 <img width="757" height="727" alt="image" src="https://github.com/user-attachments/assets/aa5717b7-a114-4c12-89bb-6f0cb4150753" />
 <img width="759" height="722" alt="image" src="https://github.com/user-attachments/assets/a174f70b-7bf3-4bb7-8c00-75212f29f7aa" />
 <img width="761" height="721" alt="image" src="https://github.com/user-attachments/assets/3c94912f-346a-4280-b006-5d7529df4080" />
-
 
 ### Result
 Thus,Frequency division multiplexing is done experimentally and output is verified.
